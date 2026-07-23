@@ -1,0 +1,26 @@
+# STM32 and IAR EWARM build files
+Debug/
+Release/
+bin/
+obj/
+
+# IAR EWARM specific
+*.dep
+*.ewd.bak
+*.ewp.bak
+*.eww.bak
+*.ewd
+*.ewu
+EWARM/settings/
+EWARM/**/BrowseInfo/
+EWARM/**/Exe/
+EWARM/**/List/
+EWARM/**/Obj/
+EWARM/**/.ninja_deps
+EWARM/**/.ninja_log
+EWARM/**/.Projekt_build_cache
+Backup*
+
+# OS files
+.DS_Store
+Thumbs.db
